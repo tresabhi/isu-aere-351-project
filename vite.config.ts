@@ -3,7 +3,7 @@ import { defineConfig } from "vite";
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: "/aere-351-project/",
+  base: "/isu-aere-351-project/",
 
   plugins: [
     react({
